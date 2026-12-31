@@ -102,10 +102,10 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2026', zh: '2026' } }
       ],
       slides: [
-        { src: 'assets/qing-lan/spread-01.jpg', dims: '3,840 × 1,776 px', bleed: false },
-        { src: 'assets/qing-lan/spread-08.jpg', dims: '1,920 × 1,280 px', bleed: false },
-        { src: 'assets/qing-lan/spread-15.jpg', dims: '1,920 × 1,280 px', bleed: false },
-        { src: 'assets/qing-lan/char-lineup.jpg', dims: '3,840 × 2,160 px', bleed: false }
+        { src: 'assets/covers/qinglan-01.jpg', dims: '3,840 × 1,776 px', bleed: true },
+        { src: 'assets/covers/qinglan-02.jpg', dims: '1,920 × 1,440 px', bleed: true },
+        { src: 'assets/covers/qinglan-03.jpg', dims: '1,920 × 1,440 px', bleed: true },
+        { src: 'assets/covers/qinglan-04.jpg', dims: '3,840 × 2,160 px', bleed: true }
       ],
       sections: [
         {
@@ -226,7 +226,7 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2026', zh: '2026' } }
       ],
       slides: [
-        { src: 'assets/melodies/scene-01.jpg', dims: '1,080 × 1,080 px', bleed: true }
+        { src: 'assets/covers/melodies-01.jpg', dims: '1,080 × 1,080 px', bleed: true }
       ],
       sections: [
         {
@@ -299,9 +299,9 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2025—2026', zh: '2025—2026' } }
       ],
       slides: [
-        { src: 'assets/reunion/felt-cover.jpg', dims: '1,006 × 1,550 px', bleed: false },
-        { src: 'assets/reunion/physical-book-1.jpg', dims: '3,995 × 5,328 px', bleed: false },
-        { src: 'assets/reunion/page-09.jpg', dims: '9,600 × 15,200 px', bleed: false }
+        { src: 'assets/covers/reunion-01.jpg', dims: '9,600 × 15,200 px', bleed: true },
+        { src: 'assets/covers/reunion-02.jpg', dims: '5,712 × 4,284 px', bleed: true },
+        { src: 'assets/covers/reunion-03.jpg', dims: '9,600 × 15,200 px', bleed: true }
       ],
       sections: [
         {
@@ -379,10 +379,10 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2025—2026', zh: '2025—2026' } }
       ],
       slides: [
-        { src: 'assets/realms/01-shian-final.jpg', dims: '2,400 × 1,350 px', bleed: false },
-        { src: 'assets/realms/02-baixiao-final.jpg', dims: '2,400 × 1,350 px', bleed: false },
-        { src: 'assets/realms/03-qingling-final.jpg', dims: '2,400 × 1,350 px', bleed: false },
-        { src: 'assets/realms/04-cenyue-final.jpg', dims: '2,400 × 1,350 px', bleed: false }
+        { src: 'assets/covers/realms-01.jpg', dims: '2,400 × 1,350 px', bleed: true },
+        { src: 'assets/covers/realms-02.jpg', dims: '2,400 × 1,350 px', bleed: true },
+        { src: 'assets/covers/realms-03.jpg', dims: '2,400 × 1,350 px', bleed: true },
+        { src: 'assets/covers/realms-04.jpg', dims: '2,400 × 1,350 px', bleed: true }
       ],
       sections: [
         {
@@ -512,7 +512,7 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2026', zh: '2026' } }
       ],
       slides: [
-        { src: 'assets/belonging/cabin-still.jpg', dims: '1,546 × 1,080 px', bleed: true }
+        { src: 'assets/covers/belonging-01.jpg', dims: '1,546 × 1,080 px', bleed: true }
       ],
       sections: [
         {
@@ -568,10 +568,10 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2025—2026', zh: '2025—2026' } }
       ],
       slides: [
-        { src: 'assets/concept/porcelain-lux-splash.jpg', dims: '1,920 × 1,133 px', bleed: true },
-        { src: 'assets/concept/mirage-ui-mockup.jpg', dims: '1,064 × 598 px', bleed: true },
-        { src: 'assets/concept/kannazuki-splash.jpg', dims: '16,359 × 7,914 px', bleed: true },
-        { src: 'assets/concept/floating-island-final.jpg', dims: '3,840 × 2,160 px', bleed: true }
+        { src: 'assets/covers/concept-01.jpg', dims: '1,920 × 1,133 px', bleed: true },
+        { src: 'assets/covers/concept-02.jpg', dims: '1,064 × 598 px', bleed: true },
+        { src: 'assets/covers/concept-03.jpg', dims: '16,359 × 7,914 px', bleed: true },
+        { src: 'assets/covers/concept-04.jpg', dims: '3,840 × 2,160 px', bleed: true }
       ],
       sections: [
         {
@@ -669,9 +669,9 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2025', zh: '2025' } }
       ],
       slides: [
-        { src: 'assets/cat-on-train/pdf-page-05.jpg', dims: '5,600 × 3,333 px', bleed: false },
-        { src: 'assets/cat-on-train/pdf-page-01.jpg', dims: '5,333 × 2,240 px', bleed: false },
-        { src: 'assets/cat-on-train/pdf-page-04.jpg', dims: '5,333 × 6,933 px', bleed: false }
+        { src: 'assets/covers/cat-01.jpg', dims: '5,600 × 3,333 px', bleed: true },
+        { src: 'assets/covers/cat-02.jpg', dims: '5,333 × 2,240 px', bleed: true },
+        { src: 'assets/covers/cat-03.jpg', dims: '5,333 × 6,933 px', bleed: true }
       ],
       sections: [
         {
@@ -724,10 +724,9 @@ window.PORTFOLIO_DATA = {
         { label: { en: 'YEAR', zh: '创作年份' }, value: { en: '2025—2026', zh: '2025—2026' } }
       ],
       slides: [
-        { src: 'assets/brand/molly-tea-mockup.jpg', dims: '1,918 × 972 px', bleed: false },
-        { src: 'assets/brand/adopt-poster.jpg', dims: '1,920 × 2,850 px', bleed: false },
-        { src: 'assets/brand/stray-sheep-cover.jpg', dims: '1,920 × 1,920 px', bleed: false },
-        { src: 'assets/brand/mirror-editorial.jpg', dims: '1,920 × 2,400 px', bleed: false }
+        { src: 'assets/covers/brand-01.jpg', dims: '1,918 × 972 px', bleed: true },
+        { src: 'assets/covers/brand-02.jpg', dims: '1,920 × 2,850 px', bleed: true },
+        { src: 'assets/covers/brand-03.jpg', dims: '1,920 × 1,920 px', bleed: true }
       ],
       sections: [
         {

@@ -251,31 +251,18 @@ button {
   color: var(--paper);
 }
 
-/* 12-Column Rhythmic Mixed Grid */
+/* Symmetric 2-Column Unified 16:10 Grid */
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 48px 30px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 34px;
   padding-bottom: 72px;
 }
 
 .project-card {
-  grid-column: span 6;
   display: flex;
   flex-direction: column;
   min-width: 0;
-}
-
-.project-card[data-span="7"] {
-  grid-column: span 7;
-}
-
-.project-card[data-span="5"] {
-  grid-column: span 5;
-}
-
-.project-grid.is-filtered .project-card {
-  grid-column: span 6;
 }
 
 .project-card[hidden] {
@@ -284,25 +271,24 @@ button {
 
 .card-link {
   display: block;
-  group: card;
 }
 
 .project-cover {
   position: relative;
   width: 100%;
-  height: clamp(300px, 30vw, 435px);
+  aspect-ratio: 16 / 10;
   background: var(--slot);
   overflow: hidden;
-  border: 1px solid rgba(36, 40, 37, 0.06);
-  transition: background-color 0.25s ease, border-color 0.25s ease;
+  border: 1px solid rgba(36, 40, 37, 0.08);
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.3s ease;
 }
 
 .card-link:hover .project-cover {
   background: var(--slot-hover);
-  border-color: rgba(58, 102, 93, 0.28);
+  border-color: rgba(58, 102, 93, 0.34);
 }
 
-/* Stacked Slides inside Static Cards */
+/* Stacked Full-Bleed 16:10 Slides inside Static Cards */
 .cover-slides {
   position: relative;
   width: 100%;
@@ -314,8 +300,8 @@ button {
   inset: 0;
   width: 100%;
   height: 100%;
-  padding: 18px;
-  object-fit: contain;
+  padding: 0;
+  object-fit: cover;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1150,13 +1136,6 @@ video:fullscreen {
   .brand-wordmark {
     text-align: left;
   }
-  .project-card[data-span="7"],
-  .project-card[data-span="5"] {
-    grid-column: span 6;
-  }
-  .project-cover {
-    height: clamp(250px, 32vw, 360px);
-  }
   .about-grid {
     grid-template-columns: 260px 1fr;
     gap: 36px;
@@ -1180,16 +1159,6 @@ video:fullscreen {
   .project-grid {
     grid-template-columns: 1fr;
     gap: 38px;
-  }
-  .project-card,
-  .project-card[data-span="7"],
-  .project-card[data-span="5"],
-  .project-grid.is-filtered .project-card {
-    grid-column: 1 / -1;
-  }
-  .project-cover {
-    height: auto;
-    aspect-ratio: 1.42;
   }
   .meta-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
